@@ -1,5 +1,15 @@
-# Proyecto de Realidad Aumentada 🚗
+# AR DRIVE
 
+## Objetivo y contexto de uso
+Integrar un automóvil digital en el entorno físico mediante un marcador. Experiencia académica de Taller de Diseño de Interfaces, dirigida a usuarios que exploran la interacción propuesta.
+
+## Tecnologías y materiales
+A-Frame, AR.js, HTML, JavaScript y cámara.
+
+## Instalación y ejecución
+Abrir index.html con Live Server o HTTPS, autorizar cámara y apuntar al [marcador Hiro](https://raw.githubusercontent.com/AR-js-org/AR.js/master/data/images/hiro.png).
+
+## Documentación existente del proyecto
 ## Descripción del proyecto
 Este proyecto consiste en desarrollar una experiencia interactiva de realidad aumentada, donde, a través de la cámara de un dispositivo, se reconoce una imagen específica y se proyecta un automóvil en 3D sobre ella.
 
@@ -24,3 +34,14 @@ También fue importante conseguir que el modelo se mantuviera alineado con la im
 
 ## Resultado final
 Se desarrolló una experiencia de realidad aumentada en la que, al enfocar una imagen con la cámara, aparece un automóvil tridimensional sobre ella, combinando el mundo físico con elementos digitales.
+
+## Registro visual y técnico
+![Registro disponible](o.jpg)
+
+El código y los archivos del repositorio permiten revisar la implementación. Los bocetos, pruebas e iteraciones no documentados deben incorporarse con evidencia original.
+
+## Video demostrativo
+Pendiente de incorporar un registro audiovisual original del funcionamiento.
+
+## Portafolio
+[Ver portafolio](https://2605-ac.github.io/Portafolio/)
