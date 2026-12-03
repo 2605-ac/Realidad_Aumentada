@@ -31,6 +31,10 @@ El automóvil fue construido con geometrías tridimensionales de A-Frame. Los pr
 
 Marcador utilizado para activar la visualización del automóvil 3D mediante la cámara.
 
+## Video demostrativo
+
+[Ver demostración de AR DRIVE](https://youtube.com/shorts/k-PHF4Qb4lI?si=tHyjcXJ6ElBHGVEG)
+
 ## Autora
 
 Antonia Caroca · Universidad Adolfo Ibáñez
