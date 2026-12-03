@@ -16,7 +16,7 @@ Experiencia interactiva que integra un automóvil tridimensional en el entorno f
 
 1. [Abrir AR DRIVE](https://2605-ac.github.io/Portafolio/realidad-aumentada.html).
 2. Activar la cámara y autorizar su acceso.
-3. Apuntar al [marcador Hiro](https://raw.githubusercontent.com/AR-js-org/AR.js/master/data/images/hiro.png), impreso o visible en otra pantalla.
+3. Apuntar al [marcador Hiro](hiro.png), impreso o visible en otra pantalla.
 4. Explorar el automóvil 3D desde distintos ángulos.
 
 Para ejecutar localmente, abrir `index.html` mediante Live Server.
@@ -27,7 +27,9 @@ El automóvil fue construido con geometrías tridimensionales de A-Frame. Los pr
 
 ## Registro visual
 
-![Registro del proyecto](o.jpg)
+![Marcador Hiro utilizado en AR DRIVE](hiro.png)
+
+Marcador utilizado para activar la visualización del automóvil 3D mediante la cámara.
 
 ## Autora
 
