@@ -1,44 +1,36 @@
-# AR DRIVE
+# AR DRIVE — Realidad Aumentada
 
-## Objetivo y contexto de uso
-Integrar un automóvil digital en el entorno físico mediante un marcador. Experiencia académica de Taller de Diseño de Interfaces, dirigida a usuarios que exploran la interacción propuesta.
+**Encargo 09 · Taller de Diseño de Interfaces**
 
-## Tecnologías y materiales
-A-Frame, AR.js, HTML, JavaScript y cámara.
+## Descripción
 
-## Instalación y ejecución
-Abrir index.html con Live Server o HTTPS, autorizar cámara y apuntar al [marcador Hiro](https://raw.githubusercontent.com/AR-js-org/AR.js/master/data/images/hiro.png).
+Experiencia interactiva que integra un automóvil tridimensional en el entorno físico mediante la cámara y el reconocimiento del marcador Hiro. El objetivo es explorar la relación entre el espacio real y los elementos digitales.
 
-## Documentación existente del proyecto
-## Descripción del proyecto
-Este proyecto consiste en desarrollar una experiencia interactiva de realidad aumentada, donde, a través de la cámara de un dispositivo, se reconoce una imagen específica y se proyecta un automóvil en 3D sobre ella.
+## Tecnologías
 
-El objetivo es explorar cómo la realidad aumentada permite integrar elementos digitales en el entorno físico, creando una experiencia visual e interactiva.
+- HTML, CSS y JavaScript.
+- A-Frame y AR.js.
+- Cámara del dispositivo.
 
-## ¿Cómo funciona?
-1. El usuario abre la experiencia de realidad aumentada.
-2. La cámara detecta una imagen previamente definida.
-3. Al reconocer la imagen, aparece un automóvil 3D sobre ella.
-4. El automóvil se visualiza integrado al entorno real a través de la pantalla.
+## Funcionamiento
 
-## Herramientas utilizadas
-- Visual Studio Code
-- HTML y JavaScript
-- Tecnología de realidad aumentada basada en reconocimiento de imágenes
-- Modelo 3D de un automóvil
+1. [Abrir AR DRIVE](https://2605-ac.github.io/Portafolio/realidad-aumentada.html).
+2. Activar la cámara y autorizar su acceso.
+3. Apuntar al [marcador Hiro](https://raw.githubusercontent.com/AR-js-org/AR.js/master/data/images/hiro.png), impreso o visible en otra pantalla.
+4. Explorar el automóvil 3D desde distintos ángulos.
 
-## Desafíos del proyecto
-Uno de los principales desafíos fue lograr que la cámara reconociera correctamente la imagen y que el automóvil apareciera en la posición y escala adecuadas.
+Para ejecutar localmente, abrir `index.html` mediante Live Server.
 
-También fue importante conseguir que el modelo se mantuviera alineado con la imagen al mover la cámara.
+## Desarrollo
 
-## Resultado final
-Se desarrolló una experiencia de realidad aumentada en la que, al enfocar una imagen con la cámara, aparece un automóvil tridimensional sobre ella, combinando el mundo físico con elementos digitales.
+El automóvil fue construido con geometrías tridimensionales de A-Frame. Los principales desafíos fueron el reconocimiento del marcador, la escala del modelo y su alineación con el entorno físico.
 
-## Registro visual y técnico
-![Registro disponible](o.jpg)
+## Registro visual
 
-El código y los archivos del repositorio permiten revisar la implementación. Los bocetos, pruebas e iteraciones no documentados deben incorporarse con evidencia original.
+![Registro del proyecto](o.jpg)
 
-## Portafolio
+## Autora
+
+Antonia Caroca · Universidad Adolfo Ibáñez
+
 [Ver portafolio](https://2605-ac.github.io/Portafolio/)
